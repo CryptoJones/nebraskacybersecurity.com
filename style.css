@@ -9,6 +9,12 @@ main {
   min-height: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr 1fr;
+}
+.span {
+  grid-column: 1 / -1;
+  background: #070b12;
+  border-bottom: 1px solid #2a241c;
 }
 .group {
   display: flex;
@@ -48,6 +54,10 @@ a {
 }
 a:hover { background: #f4f1ea; color: #070b12; }
 @media (max-width: 720px) {
-  main { grid-template-columns: 1fr; }
+  main {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
   .group { min-height: 70vh; }
+  .span { min-height: 0; }
 }
