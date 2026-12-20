@@ -2,10 +2,11 @@
 
 # Nebraska Cybersecurity
 
-Landing page for the two Nebraska DEF CON groups.
+Landing page for Nebraska cyber groups.
 
 | Group | Area | Website | Chat | Email |
 |---|---|---|---|---|
+| Kernelcon | Omaha | https://kernelcon.org | https://discord.gg/gcBw6C6YJF | |
 | DC308 | Western Nebraska | https://www.dc308.com/ | | toor@dc308.com |
 | DC402 | Omaha | https://dc402.org/ | https://dc402.slack.com/ | info@dc402.org |
 | Cyber Tatanka | Lincoln | https://cybertatanka.org/ | | |
