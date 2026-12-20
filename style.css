@@ -9,7 +9,7 @@ main {
   min-height: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto 1fr 1fr;
+  grid-template-rows: auto 1fr 1fr auto;
 }
 .span {
   grid-column: 1 / -1;
@@ -41,6 +41,22 @@ img.wordmark {
   width: min(460px, 86%);
   border-radius: 0;
 }
+img.banner {
+  width: min(1000px, 92%);
+}
+.foot {
+  border-top: 1px solid #2a241c;
+  border-bottom: 0;
+}
+.updates { color: #f4f1ea; }
+.updates a {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.updates a:hover { background: transparent; color: #f4f1ea; }
 h1 { margin: 8px 0 0; letter-spacing: 0.12em; font-size: 1.6rem; }
 p { margin: 0; color: #b7b2a8; }
 nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
